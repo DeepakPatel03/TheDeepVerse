@@ -82,7 +82,7 @@ const StoreEngine = (function() {
         '📊 SEO — Optimize for Maximum Reach',
         '🎬 Second Video Practical — Advanced Workflow'
       ],
-      videoId: 'SJ0RlWMPCXI',
+      videoId: 'S_LVoH1HsuM',
       chapters: [
         { time: 179, title: 'First Video Live Practical', icon: '🎬' },
         { time: 181, title: 'Master Prompt Copy Paste', icon: '📋' },
@@ -147,7 +147,7 @@ const StoreEngine = (function() {
       variants: [
         { id: 'master-prompt-1', name: 'Master Prompt 1 (everything in black and white)', price: 69, originalPrice: 99, downloadUrl: '' },
         { id: 'master-prompt-2', name: 'Master Prompt 2 (character is in its natural colour)', price: 69, originalPrice: 99, downloadUrl: '' },
-        { id: 'ai-masterclass-full', name: 'AI Content Creation Masterclass', price: 149, originalPrice: 499, downloadUrl: '' }
+        { id: 'ai-masterclass-full', name: 'AI Content Creation Masterclass', price: 149, originalPrice: 499, downloadUrl: 'https://youtu.be/S_LVoH1HsuM' }
       ],
       method: 'Step 1: Purchase the course and login to your account.\nStep 2: Open the Course Player from your Dashboard.\nStep 3: Follow along with the video — pause and practice each step.\nStep 4: Use the FREE Master Prompts to generate your own content.\nStep 5: Create your first AI-powered video using the complete workflow.',
       price: 175,
@@ -175,13 +175,13 @@ const StoreEngine = (function() {
       language: 'Hindi',
       level: 'Beginner to Advanced',
       students: 'New',
-      lastUpdated: '2026-08-06',
+      lastUpdated: '2026-12-26',
       createdAt: Date.now()
     }
   ];
 
   // ── Data versioning ──
-  const DATA_VERSION = '2026-08-22-v7'; // v7: strip base64 from cache/Firebase, price fix
+  const DATA_VERSION = '2026-12-26-v8'; // v8: update AI Masterclass YouTube videoId to S_LVoH1HsuM
   const VERSION_KEY = 'tdv_data_version';
 
   // ── Firebase ──
